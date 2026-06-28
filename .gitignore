@@ -15,6 +15,7 @@ __pycache__/
 *.egg-info/
 venv/
 .venv/
+venv_3d/
 
 # Editor / IDE
 .vscode/
@@ -31,10 +32,23 @@ screen*.jpg
 # Test data (large media)
 scripts/*.avi
 scripts/*.mp4
+input_images/
+input_movies/
+output_movies/
 
 # Generated output
 joints.csv
 *.csv
+out_*.mp4
+out_*.mov
+out_*.webm
+out_*.png
+debug_*.png
+2.png
+*.bak
+*_ori.py
+*:Zone.Identifier
+AmMatrix/*.a
 
 # ONNX Runtime download cache (fetched by CMake at configure time)
 build/onnxruntime_dl/

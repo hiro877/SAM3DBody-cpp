@@ -60,7 +60,7 @@ endif()
 # ---------------------------------------------------------------------------
 find_package(CUDAToolkit QUIET)
 if(CUDAToolkit_FOUND)
-    set(CMAKE_CUDA_ARCHITECTURES "86" CACHE STRING "CUDA architectures" FORCE)
+    set(CMAKE_CUDA_ARCHITECTURES "75" CACHE STRING "CUDA architectures" FORCE)
     enable_language(CUDA)
     set(GGML_CUDA     ON  CACHE BOOL "" FORCE)
     set(GGML_CUDA_F16 ON  CACHE BOOL "" FORCE)
